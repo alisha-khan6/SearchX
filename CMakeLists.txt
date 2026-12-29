@@ -9,6 +9,7 @@ set(CMAKE_CXX_EXTENSIONS OFF)
 #defines execuatable and source files 
 add_executable(SearchX
     src/main.cpp
+    src/document_parser.cpp
 )
 
 # specified where to look for header files 
